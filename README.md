@@ -6,7 +6,7 @@ Usage: [docs/USAGE.md](docs/USAGE.md)
 
 ## Performance
 
-All numbers were measured on an RTX PRO 6000 Blackwell Workstation Edition with a 400 W power limit, using the `scripts/final.env` configuration unless a row says otherwise.
+All numbers were measured on an RTX PRO 6000 Blackwell Workstation Edition with a 400 W power limit, using the `scripts/measured.env` configuration unless a row says otherwise.
 
 **Single stream** (temperature 1.0, official sampling parameters, 3 prompts × 3 runs per class)
 

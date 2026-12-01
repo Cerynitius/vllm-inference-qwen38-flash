@@ -2,7 +2,7 @@
 # Qwen3.8-Flash-Next (NVFP4) on one RTX PRO 6000 Blackwell with vLLM 0.30.0 + the overlay in ../vllm.
 #   GPU:  routed experts NVFP4 + dense layers (BF16, or FP8 in the -dfp8 checkpoint) + vision + drafter
 #   host: PLE n-gram table (pinned, looked up through UVA, prefetched while the previous layer runs)
-# All switches are environment variables; scripts/final.env holds the measured configuration (see docs/USAGE.md).
+# All switches are environment variables; scripts/measured.env holds the measured configuration (see docs/USAGE.md).
 set -u
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 VENV=${VENV:-$HERE/.venv}; V=$VENV/bin

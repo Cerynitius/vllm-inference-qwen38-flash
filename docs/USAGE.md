@@ -33,12 +33,12 @@ Convert the dense projections to FP8. The output directory holds the rewritten s
 ```bash
 MODEL=/path/Qwen3.8-Flash-Next-NVFP4-dfp8 \
 DRAFTER_MODEL=/path/Qwen3.8-Flash-Next-DFlash2 \
-scripts/serve_final.sh
+scripts/serve_measured.sh
 ```
 
-`scripts/serve_final.sh` loads `scripts/final.env` and then starts `scripts/serve.sh`. Variables that are already set in the environment override the file.
+`scripts/serve_measured.sh` loads `scripts/measured.env` and then starts `scripts/serve.sh`. Variables that are already set in the environment override the file.
 
-The first start JIT-builds the FlashInfer fused MoE, `gdn_defer` and `moe_w4a8`. `PREBUILD=1 scripts/serve_final.sh` builds only the FlashInfer MoE and then exits.
+The first start JIT-builds the FlashInfer fused MoE, `gdn_defer` and `moe_w4a8`. `PREBUILD=1 scripts/serve_measured.sh` builds only the FlashInfer MoE and then exits.
 
 ## Request
 
